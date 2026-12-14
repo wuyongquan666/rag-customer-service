@@ -13,17 +13,16 @@ import time
 # 添加网页标题
 st.title("知识库更新服务")
 
+# session_state是一个字典
+if "service" not in st.session_state:
+    st.session_state["service"] = KnowledgeBaseService()
+
 # file_uploader 文件上传框
 uploaded_file = st.file_uploader(
     "请上传TXT文件",
     type=["txt"],
     accept_multiple_files=False,        # False表示仅接受一个文件的上传
 )
-
-service = KnowledgeBaseService()
-# session_state是一个字典
-if "service" not in st.session_state:
-    st.session_state["service"] = KnowledgeBaseService()
 
 if uploaded_file is not None:
     # 提取文件的名称、类型和大小
@@ -41,3 +40,36 @@ if uploaded_file is not None:
         time.sleep(1)
         result = st.session_state["service"].upload_by_str(text, file_name)
         st.write(result)
+
+# ---------------- 已入库文档管理 ----------------
+st.divider()
+st.subheader("已入库文档管理")
+
+if st.session_state.get("delete_result"):
+    st.success(st.session_state.pop("delete_result"))
+
+docs = st.session_state["service"].list_documents()
+if not docs:
+    st.info("知识库为空，请先上传文档。")
+else:
+    for d in docs:
+        col1, col2, col3 = st.columns([4, 3, 1])
+        col1.write(d["source"])
+        col2.write(f"{d['chunks']} 个文本块 | {d['create_time']}")
+        if col3.button("删除", key=f"del_{d['source']}"):
+            st.session_state["pending_delete"] = d["source"]
+            st.rerun()
+
+# 删除二次确认，防止误删
+pending = st.session_state.get("pending_delete")
+if pending:
+    st.warning(f"确认删除文档「{pending}」？删除后需重新上传才能恢复。")
+    c1, c2 = st.columns(2)
+    if c1.button("确认删除", type="primary"):
+        result = st.session_state["service"].delete_by_source(pending)
+        st.session_state.pop("pending_delete", None)
+        st.session_state["delete_result"] = result
+        st.rerun()
+    if c2.button("取消"):
+        st.session_state.pop("pending_delete", None)
+        st.rerun()

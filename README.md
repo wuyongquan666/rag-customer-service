@@ -12,7 +12,8 @@
 - 🔁 **MD5 内容去重**：对上传内容计算 MD5 指纹并记录到 `md5.text`，重复内容自动跳过
 - ✂️ **中文智能分割**：`RecursiveCharacterTextSplitter` 按中文标点与换行切分，`chunk_size=1000`、`chunk_overlap=100`，短文本（≤1000 字）不分割直接入库
 - 🧠 **向量化存储**：`bge-m3` 嵌入，向量存入 Chroma（collection 名 `rag`，本地持久化 `./chroma_db`）
-- 📝 **元数据管理**：每个文档块记录来源文件名、创建时间、操作人，便于溯源
+- 📝 **元数据管理**：每个文档块记录来源文件名、创建时间、操作人与内容 MD5，便于溯源与删除联动
+- 🗂 **文档查看与删除**：上传页列出已入库文档（文本块数、入库时间），二次确认后删除，同步清理 MD5 去重记录，同一文档可重新上传
 
 ### 🤖 智能问答
 - 🔍 **两阶段检索**：向量召回 10 条候选 → `bge-reranker-v2-m3` 交叉编码器重排序取 Top-2（可配置关闭，接口异常自动回退纯向量检索）；消融评测显示 Top-2 可回答率 79.2% → 100%
@@ -148,9 +149,11 @@ python RAG.py
 
 ## 🧩 核心模块
 
-### `knowledge_base.py` — 知识库服务（入库）
-- `get_string_md5` / `check_md5` / `save_md5`：内容级 MD5 去重
-- `KnowledgeBaseService.upload_by_str(data, filename)`：去重检查 → 文本分割 → 向量化写入 Chroma（携带 source / create_time / operator 元数据）→ 记录 MD5
+### `knowledge_base.py` — 知识库服务（入库 / 管理）
+- `get_string_md5` / `check_md5` / `save_md5` / `remove_md5`：内容级 MD5 去重与记录清理
+- `KnowledgeBaseService.upload_by_str(data, filename)`：去重检查 → 文本分割 → 向量化写入 Chroma（携带 source / create_time / operator / md5 元数据）→ 记录 MD5
+- `list_documents()`：按来源文件名聚合已入库文档（文本块数、入库时间）
+- `delete_by_source(filename)`：删除指定文档的全部文本块，并同步移除对应 MD5 记录，支持删除后重新上传
 
 ### `vector_stores.py` — 检索服务（两阶段）
 - `VectorStoreService(embedding)`：连接现有 Chroma 集合
@@ -163,8 +166,9 @@ python RAG.py
 - `chat_stream(user_query, thread_id)`：检索上下文 → 组装 Prompt（系统提示 + 上下文 + 历史消息）→ 流式生成回答 → 将完整回答写回图状态
 - `get_state(thread_id)`：读取指定会话的历史消息，供界面渲染
 
-### `app_file_uploader.py` — 知识上传页
+### `app_file_uploader.py` — 知识上传与管理页
 - 单 TXT 文件上传，展示文件名 / 格式 / 大小，`st.session_state` 复用服务实例
+- 已入库文档管理：列表展示文档与块数，删除需二次确认，删除后同步清理 MD5 记录
 
 ### `app_qa.py` — 智能客服聊天页
 - 侧边栏会话管理：新增 / 切换 / 删除会话（UUID 作为 `thread_id`，列表持久化到 `sessions.json`）
@@ -225,7 +229,6 @@ python eval/run_eval.py --limit 3     # 冒烟测试
 
 - [ ] 支持 PDF / Word / Markdown 等更多文档格式
 - [ ] 批量上传
-- [ ] 知识库管理界面（查看、删除已入库文档）
 
 ## License
 

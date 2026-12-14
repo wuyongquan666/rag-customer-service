@@ -85,7 +85,8 @@ class KnowledgeBaseService(object):
         metadata = {
             "source": filename,
             "create_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-            "operator": "吴"
+            "operator": "吴",
+            "md5": md5_hex,
         }
 
         self.chroma.add_texts(
@@ -95,6 +96,49 @@ class KnowledgeBaseService(object):
 
         save_md5(md5_hex)
         return "[成功]内容已上传至知识库"
+
+    def list_documents(self):
+        """列出已入库文档：按来源文件名聚合块数与入库时间。"""
+        result = self.chroma.get(include=["metadatas"])
+        docs = {}
+        for meta in result.get("metadatas", []):
+            source = meta.get("source", "未知来源")
+            if source not in docs:
+                docs[source] = {
+                    "source": source,
+                    "chunks": 0,
+                    "create_time": meta.get("create_time", ""),
+                }
+            docs[source]["chunks"] += 1
+        return sorted(docs.values(), key=lambda d: d["create_time"])
+
+    def delete_by_source(self, filename):
+        """按来源文件名删除文档的全部文本块，并同步清理 MD5 去重记录。"""
+        result = self.chroma.get(where={"source": filename}, include=["metadatas"])
+        ids = result.get("ids", [])
+        if not ids:
+            return "[跳过]知识库中没有该文档"
+
+        md5s = {m.get("md5") for m in result.get("metadatas", []) if m.get("md5")}
+        self.chroma.delete(ids=ids)
+        for md5_hex in md5s:
+            remove_md5(md5_hex)
+
+        if len(md5s) < len(ids) and not md5s:
+            return (f"[成功]已删除 {filename}（{len(ids)} 个文本块）。"
+                    "注意：该文档为旧版入库，无 MD5 映射，如需重新上传请手动清理 md5.text 对应记录")
+        return f"[成功]已删除 {filename}（{len(ids)} 个文本块），可重新上传"
+
+
+def remove_md5(md5_str: str):
+    """从 MD5 记录文件中移除指定记录（删除文档时调用）。"""
+    if not os.path.exists(config.md5_path):
+        return
+    with open(config.md5_path, "r", encoding="utf-8") as f:
+        lines = [line.strip() for line in f.readlines()]
+    lines = [line for line in lines if line and line != md5_str]
+    with open(config.md5_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + ("\n" if lines else ""))
 
 
 if __name__ == "__main__":
