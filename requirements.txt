@@ -1,0 +1,22 @@
+# ============================================================
+# 智能客服 RAG 系统 依赖清单
+# 安装方式：pip install -r requirements.txt
+# Python 3.14（3.10+ 理论兼容，未在低版本验证）
+# ============================================================
+
+# ---- Web 界面 ----
+streamlit==1.61.1
+
+# ---- LangChain 框架 ----
+langchain==1.3.14
+langchain-core==1.9.4
+langchain-openai==1.8.8
+langchain-chroma==1.1.0
+langchain-text-splitters==1.1.2
+
+# ---- LangGraph（对话流程编排 + SQLite 会话记忆）----
+langgraph==1.2.25
+langgraph-checkpoint-sqlite==3.2.0
+
+# ---- 向量数据库 ----
+chromadb==1.5.9

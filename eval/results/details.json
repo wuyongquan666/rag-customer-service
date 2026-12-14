@@ -1,0 +1,5138 @@
+[
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "size-01",
+    "question": "我身高172cm体重65kg，应该买什么码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "size-02",
+    "question": "160cm、50kg的人穿什么尺码合适？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.25
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "size-03",
+    "question": "身高183体重80公斤选哪个码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "size-04",
+    "question": "XL码适合什么身高体重范围的人？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "size-05",
+    "question": "M码的适用身高体重是多少？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "size-06",
+    "question": "我175cm、75kg，买L码会不会偏小？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "size-07",
+    "question": "店里最大的码是什么？适合多高的人穿？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "size-08",
+    "question": "168cm、58kg应该选什么尺码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "wash-01",
+    "question": "洗衣服的水温控制在多少度合适？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "wash-02",
+    "question": "可以用漂白剂洗衣服吗？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "wash-03",
+    "question": "机洗怎么做才能防止衣服变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "wash-04",
+    "question": "衣服浸泡多久比较好？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "wash-05",
+    "question": "怎么晾晒才能避免肩部变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "wash-06",
+    "question": "涤纶面料熨烫时要注意什么？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "wash-07",
+    "question": "纯棉衣服机洗完应该怎么打理？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "wash-08",
+    "question": "棉涤混纺的面料洗涤时有什么禁忌？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "color-01",
+    "question": "皮肤偏黄的人适合穿什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "color-02",
+    "question": "暖黄皮应该避开哪些颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "color-03",
+    "question": "上班通勤穿什么颜色显得干练专业？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "color-04",
+    "question": "约会聚会穿什么颜色比较凸显气质？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "color-05",
+    "question": "哪个颜色最显瘦？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "color-06",
+    "question": "皮肤白皙的人适合穿亮色吗？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "color-07",
+    "question": "小麦色皮肤穿什么颜色能凸显健康质感？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector",
+    "id": "color-08",
+    "question": "秋冬季节想提升气色，推荐什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "size-01",
+    "question": "我身高172cm体重65kg，应该买什么码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "size-02",
+    "question": "160cm、50kg的人穿什么尺码合适？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "size-03",
+    "question": "身高183体重80公斤选哪个码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "size-04",
+    "question": "XL码适合什么身高体重范围的人？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "size-05",
+    "question": "M码的适用身高体重是多少？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "size-06",
+    "question": "我175cm、75kg，买L码会不会偏小？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "size-07",
+    "question": "店里最大的码是什么？适合多高的人穿？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "size-08",
+    "question": "168cm、58kg应该选什么尺码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "wash-01",
+    "question": "洗衣服的水温控制在多少度合适？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "wash-02",
+    "question": "可以用漂白剂洗衣服吗？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "wash-03",
+    "question": "机洗怎么做才能防止衣服变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "wash-04",
+    "question": "衣服浸泡多久比较好？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "wash-05",
+    "question": "怎么晾晒才能避免肩部变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "wash-06",
+    "question": "涤纶面料熨烫时要注意什么？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "wash-07",
+    "question": "纯棉衣服机洗完应该怎么打理？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "wash-08",
+    "question": "棉涤混纺的面料洗涤时有什么禁忌？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "color-01",
+    "question": "皮肤偏黄的人适合穿什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "color-02",
+    "question": "暖黄皮应该避开哪些颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "color-03",
+    "question": "上班通勤穿什么颜色显得干练专业？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "color-04",
+    "question": "约会聚会穿什么颜色比较凸显气质？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "color-05",
+    "question": "哪个颜色最显瘦？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "color-06",
+    "question": "皮肤白皙的人适合穿亮色吗？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "color-07",
+    "question": "小麦色皮肤穿什么颜色能凸显健康质感？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 200,
+    "mode": "vector+rerank",
+    "id": "color-08",
+    "question": "秋冬季节想提升气色，推荐什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "size-01",
+    "question": "我身高172cm体重65kg，应该买什么码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "size-02",
+    "question": "160cm、50kg的人穿什么尺码合适？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "size-03",
+    "question": "身高183体重80公斤选哪个码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "size-04",
+    "question": "XL码适合什么身高体重范围的人？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "size-05",
+    "question": "M码的适用身高体重是多少？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "size-06",
+    "question": "我175cm、75kg，买L码会不会偏小？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "size-07",
+    "question": "店里最大的码是什么？适合多高的人穿？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "size-08",
+    "question": "168cm、58kg应该选什么尺码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "wash-01",
+    "question": "洗衣服的水温控制在多少度合适？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "wash-02",
+    "question": "可以用漂白剂洗衣服吗？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "wash-03",
+    "question": "机洗怎么做才能防止衣服变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "wash-04",
+    "question": "衣服浸泡多久比较好？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "wash-05",
+    "question": "怎么晾晒才能避免肩部变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "wash-06",
+    "question": "涤纶面料熨烫时要注意什么？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "wash-07",
+    "question": "纯棉衣服机洗完应该怎么打理？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "wash-08",
+    "question": "棉涤混纺的面料洗涤时有什么禁忌？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "color-01",
+    "question": "皮肤偏黄的人适合穿什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "color-02",
+    "question": "暖黄皮应该避开哪些颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "color-03",
+    "question": "上班通勤穿什么颜色显得干练专业？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "color-04",
+    "question": "约会聚会穿什么颜色比较凸显气质？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "color-05",
+    "question": "哪个颜色最显瘦？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "color-06",
+    "question": "皮肤白皙的人适合穿亮色吗？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "color-07",
+    "question": "小麦色皮肤穿什么颜色能凸显健康质感？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector",
+    "id": "color-08",
+    "question": "秋冬季节想提升气色，推荐什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "size-01",
+    "question": "我身高172cm体重65kg，应该买什么码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "size-02",
+    "question": "160cm、50kg的人穿什么尺码合适？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "size-03",
+    "question": "身高183体重80公斤选哪个码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "size-04",
+    "question": "XL码适合什么身高体重范围的人？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "size-05",
+    "question": "M码的适用身高体重是多少？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "size-06",
+    "question": "我175cm、75kg，买L码会不会偏小？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "size-07",
+    "question": "店里最大的码是什么？适合多高的人穿？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "size-08",
+    "question": "168cm、58kg应该选什么尺码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "wash-01",
+    "question": "洗衣服的水温控制在多少度合适？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "wash-02",
+    "question": "可以用漂白剂洗衣服吗？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "wash-03",
+    "question": "机洗怎么做才能防止衣服变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "wash-04",
+    "question": "衣服浸泡多久比较好？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "wash-05",
+    "question": "怎么晾晒才能避免肩部变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "wash-06",
+    "question": "涤纶面料熨烫时要注意什么？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "wash-07",
+    "question": "纯棉衣服机洗完应该怎么打理？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "wash-08",
+    "question": "棉涤混纺的面料洗涤时有什么禁忌？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "color-01",
+    "question": "皮肤偏黄的人适合穿什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "color-02",
+    "question": "暖黄皮应该避开哪些颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "color-03",
+    "question": "上班通勤穿什么颜色显得干练专业？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "color-04",
+    "question": "约会聚会穿什么颜色比较凸显气质？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "color-05",
+    "question": "哪个颜色最显瘦？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "color-06",
+    "question": "皮肤白皙的人适合穿亮色吗？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "color-07",
+    "question": "小麦色皮肤穿什么颜色能凸显健康质感？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 500,
+    "mode": "vector+rerank",
+    "id": "color-08",
+    "question": "秋冬季节想提升气色，推荐什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "size-01",
+    "question": "我身高172cm体重65kg，应该买什么码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "size-02",
+    "question": "160cm、50kg的人穿什么尺码合适？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "size-03",
+    "question": "身高183体重80公斤选哪个码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "size-04",
+    "question": "XL码适合什么身高体重范围的人？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "size-05",
+    "question": "M码的适用身高体重是多少？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "size-06",
+    "question": "我175cm、75kg，买L码会不会偏小？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "size-07",
+    "question": "店里最大的码是什么？适合多高的人穿？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "size-08",
+    "question": "168cm、58kg应该选什么尺码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "wash-01",
+    "question": "洗衣服的水温控制在多少度合适？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "wash-02",
+    "question": "可以用漂白剂洗衣服吗？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "wash-03",
+    "question": "机洗怎么做才能防止衣服变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "wash-04",
+    "question": "衣服浸泡多久比较好？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "wash-05",
+    "question": "怎么晾晒才能避免肩部变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "wash-06",
+    "question": "涤纶面料熨烫时要注意什么？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "wash-07",
+    "question": "纯棉衣服机洗完应该怎么打理？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "wash-08",
+    "question": "棉涤混纺的面料洗涤时有什么禁忌？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "color-01",
+    "question": "皮肤偏黄的人适合穿什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "color-02",
+    "question": "暖黄皮应该避开哪些颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "color-03",
+    "question": "上班通勤穿什么颜色显得干练专业？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "color-04",
+    "question": "约会聚会穿什么颜色比较凸显气质？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "color-05",
+    "question": "哪个颜色最显瘦？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "color-06",
+    "question": "皮肤白皙的人适合穿亮色吗？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "color-07",
+    "question": "小麦色皮肤穿什么颜色能凸显健康质感？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.3333333333333333
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector",
+    "id": "color-08",
+    "question": "秋冬季节想提升气色，推荐什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0.0,
+        "coverage": 0.0,
+        "answerable": 0.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 0.5
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "size-01",
+    "question": "我身高172cm体重65kg，应该买什么码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "size-02",
+    "question": "160cm、50kg的人穿什么尺码合适？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "size-03",
+    "question": "身高183体重80公斤选哪个码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "size-04",
+    "question": "XL码适合什么身高体重范围的人？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "洗涤养护.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "size-05",
+    "question": "M码的适用身高体重是多少？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "size-06",
+    "question": "我175cm、75kg，买L码会不会偏小？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "size-07",
+    "question": "店里最大的码是什么？适合多高的人穿？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "size-08",
+    "question": "168cm、58kg应该选什么尺码？",
+    "expected_source": "尺码推荐.txt",
+    "retrieved_sources": [
+      "尺码推荐.txt",
+      "颜色选择.txt",
+      "洗涤养护.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "wash-01",
+    "question": "洗衣服的水温控制在多少度合适？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "尺码推荐.txt",
+      "颜色选择.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "wash-02",
+    "question": "可以用漂白剂洗衣服吗？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "wash-03",
+    "question": "机洗怎么做才能防止衣服变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "wash-04",
+    "question": "衣服浸泡多久比较好？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "wash-05",
+    "question": "怎么晾晒才能避免肩部变形？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "wash-06",
+    "question": "涤纶面料熨烫时要注意什么？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "wash-07",
+    "question": "纯棉衣服机洗完应该怎么打理？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "wash-08",
+    "question": "棉涤混纺的面料洗涤时有什么禁忌？",
+    "expected_source": "洗涤养护.txt",
+    "retrieved_sources": [
+      "洗涤养护.txt",
+      "颜色选择.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "color-01",
+    "question": "皮肤偏黄的人适合穿什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "color-02",
+    "question": "暖黄皮应该避开哪些颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "color-03",
+    "question": "上班通勤穿什么颜色显得干练专业？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "color-04",
+    "question": "约会聚会穿什么颜色比较凸显气质？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "color-05",
+    "question": "哪个颜色最显瘦？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "color-06",
+    "question": "皮肤白皙的人适合穿亮色吗？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "color-07",
+    "question": "小麦色皮肤穿什么颜色能凸显健康质感？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  },
+  {
+    "chunk_size": 1000,
+    "mode": "vector+rerank",
+    "id": "color-08",
+    "question": "秋冬季节想提升气色，推荐什么颜色？",
+    "expected_source": "颜色选择.txt",
+    "retrieved_sources": [
+      "颜色选择.txt",
+      "洗涤养护.txt",
+      "尺码推荐.txt"
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "2": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "3": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "5": {
+        "hit": 1.0,
+        "coverage": 1.0,
+        "answerable": 1.0
+      },
+      "mrr": 1.0
+    }
+  }
+]

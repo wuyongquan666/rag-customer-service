@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+
+# 运行时产物（均可自动重建，勿提交）
+chroma_db/
+md5.text
+checkpoints.sqlite
+checkpoints.sqlite-shm
+checkpoints.sqlite-wal
+sessions.json
+eval/.cache/
+
+# 密钥与本地配置
+.env
