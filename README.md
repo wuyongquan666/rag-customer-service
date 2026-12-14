@@ -25,7 +25,7 @@
 
 | 分类 | 技术 |
 | ---- | ---- |
-| 语言 | Python 3.14 |
+| 语言 | Python 3.10+（实测 3.14） |
 | Web 界面 | Streamlit（上传页 + 聊天页） |
 | 流程编排 | LangGraph `StateGraph` + `SqliteSaver`（SQLite 持久化记忆） |
 | 框架 | LangChain（LCEL、`init_chat_model`、`OpenAIEmbeddings`） |
@@ -39,7 +39,7 @@
 ## 📂 项目结构
 
 ```
-RAG_Project_01/
+rag-customer-service/
 ├── app_file_uploader.py   # Streamlit 知识库上传页（知识入库入口）
 ├── app_qa.py              # Streamlit 智能客服聊天页（问答入口，含会话管理）
 ├── RAG.py                 # 核心：LangGraph 检索流程 + 流式生成 + SqliteSaver 记忆
@@ -69,7 +69,14 @@ RAG_Project_01/
 
 ## 🚀 快速开始
 
-### 1. 环境准备
+### 1. 获取代码
+
+```bash
+git clone https://github.com/wuyongquan666/rag-customer-service.git
+cd rag-customer-service
+```
+
+### 2. 环境准备（Python 3.10+，项目实测 3.14）
 
 ```bash
 # 创建并激活虚拟环境
@@ -83,7 +90,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### 2. 配置 API Key
+### 3. 配置 API Key
 
 密钥优先从环境变量读取（`config_data.py` 中不包含任何真实密钥），缺失时自动回退读取项目根目录的 `.env` 文件：
 
@@ -111,7 +118,7 @@ SILICONFLOW_API_KEY=sk-你的硅基流动密钥
 
 注意两个 Key 的对应关系：**百炼 Key 用于对话模型，硅基流动 Key 用于嵌入与重排序模型**，填反会报 401。
 
-### 3. 启动服务
+### 4. 启动服务
 
 **知识库更新页**（上传文档入库）：
 
@@ -127,7 +134,7 @@ streamlit run app_qa.py
 
 浏览器访问 `http://localhost:8501`。**首次使用请先在上传页把 `data/` 下的 3 份示例文档上传入库**（克隆仓库后向量库为空），再打开问答页咨询。
 
-### 4. 命令行测试（可选）
+### 5. 命令行测试（可选）
 
 ```bash
 # 测试向量检索（需先完成知识入库）
