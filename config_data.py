@@ -2,11 +2,32 @@
 """
 全局配置
 
-API Key 通过环境变量注入，切勿将真实密钥硬编码在代码中并提交到仓库：
-    DASHSCOPE_API_KEY    阿里云百炼（通义千问）API Key
-    SILICONFLOW_API_KEY  硅基流动（嵌入模型）API Key
+API Key 优先从环境变量读取，缺失时回退读取项目根目录的 .env 文件（已被 gitignore，不会提交）：
+    DASHSCOPE_API_KEY    阿里云百炼（通义千问）API Key —— 用于对话模型
+    SILICONFLOW_API_KEY  硅基流动 API Key —— 用于嵌入与重排序模型
+切勿将真实密钥硬编码在代码中并提交到仓库。
 """
 import os
+
+
+def _load_env_file():
+    """环境变量缺失时，从项目根目录 .env 回退读取（格式 KEY=VALUE，每行一条）。"""
+    env_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+    if not os.path.exists(env_path):
+        return
+    with open(env_path, "r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, _, value = line.partition("=")
+            key = key.strip()
+            value = value.strip().strip('"').strip("'")
+            if key and value and not os.getenv(key):
+                os.environ[key] = value
+
+
+_load_env_file()
 
 md5_path = "md5.text"
 

@@ -85,7 +85,7 @@ pip install -r requirements.txt
 
 ### 2. 配置 API Key
 
-密钥通过环境变量注入（`config_data.py` 中不包含任何真实密钥）：
+密钥优先从环境变量读取（`config_data.py` 中不包含任何真实密钥），缺失时自动回退读取项目根目录的 `.env` 文件：
 
 - `DASHSCOPE_API_KEY`：阿里云百炼 API Key（对话模型），在 [百炼控制台](https://bailian.console.aliyun.com/) 获取
 - `SILICONFLOW_API_KEY`：硅基流动 API Key（嵌入模型），在 [SiliconFlow](https://cloud.siliconflow.cn/) 获取
@@ -101,6 +101,15 @@ $env:SILICONFLOW_API_KEY = "sk-你的硅基流动密钥"
 export DASHSCOPE_API_KEY="sk-你的百炼密钥"
 export SILICONFLOW_API_KEY="sk-你的硅基流动密钥"
 ```
+
+也可以不用环境变量：在项目根目录创建 `.env` 文件（已被 `.gitignore` 排除，不会提交），写入：
+
+```
+DASHSCOPE_API_KEY=sk-你的百炼密钥
+SILICONFLOW_API_KEY=sk-你的硅基流动密钥
+```
+
+注意两个 Key 的对应关系：**百炼 Key 用于对话模型，硅基流动 Key 用于嵌入与重排序模型**，填反会报 401。
 
 ### 3. 启动服务
 
