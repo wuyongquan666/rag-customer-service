@@ -1,4 +1,12 @@
 """ReAct Agent：create_agent + 中间件 + SQLite 会话记忆"""
+import os
+import sys
+
+# 支持直接以脚本路径运行（python -m 方式不受影响）
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+
 import sqlite3
 import warnings
 

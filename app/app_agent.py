@@ -178,7 +178,7 @@ for i, message in enumerate(st.session_state["messages"]):
         if message["role"] == "assistant":
             report_download(message["content"], key=f"dl_hist_{i}")
 
-prompt = st.chat_input("试试：毛衣怎么洗？/ 我身高175体重70kg穿什么码？/ 生成我的个人衣物护理报告")
+prompt = st.chat_input("试试：毛衣怎么洗？/ 我身高170体重60kg穿什么码？/ 生成我的个人衣物护理报告")
 if prompt:
     st.chat_message("user").write(prompt)
     st.session_state["messages"].append({"role": "user", "content": prompt, "thinking": []})
