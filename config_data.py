@@ -8,6 +8,10 @@ API Key 优先从环境变量读取，缺失时回退读取项目根目录的 .e
 切勿将真实密钥硬编码在代码中并提交到仓库。
 """
 import os
+from pathlib import Path
+
+# 项目根目录：运行时路径统一锚定于此，与启动目录无关
+ROOT_DIR = Path(__file__).resolve().parent
 
 
 def _load_env_file():
@@ -29,11 +33,11 @@ def _load_env_file():
 
 _load_env_file()
 
-md5_path = "md5.text"
+md5_path = str(ROOT_DIR / "md5.text")
 
 # Chroma
 collection_name = "rag"
-persist_directory = "./chroma_db"
+persist_directory = str(ROOT_DIR / "chroma_db")
 
 # spliter
 chunk_size = 1000
@@ -59,3 +63,12 @@ use_rerank = True
 rerank_model_name = "BAAI/bge-reranker-v2-m3"
 rerank_candidates = 10          # 第一阶段向量召回的候选数量
 rerank_base_url = "https://api.siliconflow.cn/v1"
+
+# ---------------- Agent 模式（ReAct 工具调用） ----------------
+checkpoint_path = str(ROOT_DIR / "checkpoints.sqlite")             # 经典模式会话记忆
+agent_checkpoint_path = str(ROOT_DIR / "agent_checkpoints.sqlite")  # Agent 会话记忆（与经典模式独立）
+rag_history_window = 12          # RAG 工具读取的历史消息条数（约 6 轮问答）
+agent_recursion_limit = 40       # LangGraph 递归上限（约束单轮工具调用次数）
+external_data_path = str(ROOT_DIR / "data" / "external" / "care_records.csv")  # 模拟外部系统的衣物护理记录
+prompts_dir = str(ROOT_DIR / "prompts")   # 提示词模板目录
+log_dir = str(ROOT_DIR / "logs")          # 日志目录（按天落盘）

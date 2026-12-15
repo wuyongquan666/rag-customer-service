@@ -1,6 +1,6 @@
 import sqlite3
 from langchain_core.output_parsers import StrOutputParser
-from vector_stores import VectorStoreService
+from rag.vector_stores import VectorStoreService
 import config_data as config
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_openai import OpenAIEmbeddings
@@ -34,7 +34,7 @@ class RagService:
             streaming=True,
         )
 
-        self.conn_str = "checkpoints.sqlite"
+        self.conn_str = config.checkpoint_path
         self.conn = sqlite3.connect(self.conn_str, check_same_thread=False)
         self.saver = SqliteSaver(self.conn)
         self.saver.setup()

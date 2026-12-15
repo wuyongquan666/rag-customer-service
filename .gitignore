@@ -13,6 +13,11 @@ checkpoints.sqlite-shm
 checkpoints.sqlite-wal
 sessions.json
 eval/.cache/
+logs/
+agent_checkpoints.sqlite
+agent_checkpoints.sqlite-shm
+agent_checkpoints.sqlite-wal
+agent_sessions.json
 
 # 密钥与本地配置
 .env

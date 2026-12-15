@@ -1,6 +1,9 @@
 # 智能客服 RAG 系统
 
-基于 **LangChain + LangGraph + Chroma + Streamlit** 构建的检索增强生成（RAG）智能客服系统。覆盖知识库管理（TXT 上传、MD5 去重、中文文本分割、向量化入库）与智能问答（向量检索、大模型流式生成、多会话持久记忆）完整链路。
+基于 **LangChain + LangGraph + Chroma + Streamlit** 构建的检索增强生成（RAG）智能客服系统。覆盖知识库管理（TXT/PDF 上传、批量入库、MD5 去重、中文文本分割、向量化入库、文档删除）与智能问答完整链路，问答提供双模式：
+
+- **经典模式**（`app/app_qa.py`）：LangGraph 编排「检索 → 上下文组装 → 流式生成」固定链路；
+- **Agent 模式**（`app/app_agent.py`）：ReAct 自主推理 + 8 个工具调用（知识检索 / 尺码查表 / 天气定位 / 护理报告工具链），三类中间件全链路监控，思考过程可视化，报告场景提示词动态切换。
 
 - 对话模型：阿里云百炼 通义千问（DashScope OpenAI 兼容模式）
 - 嵌入模型：硅基流动 SiliconFlow `BAAI/bge-m3`
@@ -8,7 +11,7 @@
 ## ✨ 功能特性
 
 ### 📚 知识库管理
-- 📤 **网页上传入库**：Streamlit 页面上传 UTF-8 编码的 TXT 文档，一键写入向量库
+- 📤 **网页上传入库**：Streamlit 页面上传 TXT / PDF 文档（支持多选批量），一键写入向量库；PDF 经 pypdf 提取文本
 - 🔁 **MD5 内容去重**：对上传内容计算 MD5 指纹并记录到 `md5.text`，重复内容自动跳过
 - ✂️ **中文智能分割**：`RecursiveCharacterTextSplitter` 按中文标点与换行切分，`chunk_size=1000`、`chunk_overlap=100`，短文本（≤1000 字）不分割直接入库
 - 🧠 **向量化存储**：`bge-m3` 嵌入，向量存入 Chroma（collection 名 `rag`，本地持久化 `./chroma_db`）
@@ -21,6 +24,14 @@
 - 💬 **流式聊天界面**：Streamlit 对话页，打字机式实时输出
 - 🕘 **多会话持久记忆**：`SqliteSaver` 将对话状态持久化到 `checkpoints.sqlite`，按 `thread_id` 隔离；侧边栏支持**新建 / 切换 / 删除会话**，会话列表存于 `sessions.json`，重启后历史不丢失
 
+### 🧠 Agent 模式（ReAct 工具调用）
+- 🔁 **自主推理**：模型自主判断「信息是否足够 → 是否调工具 → 再判断」，单轮工具调用受递归上限约束（提示词约定最多 5 次）
+- 🛠 **8 个工具**：知识库检索总结（复用两阶段重排序）、确定性尺码查表、模拟天气/定位、报告工具链（用户ID / 当前月份 / 护理记录 / 报告标记）
+- 📊 **三类中间件**：工具调用监控（参数/耗时/异常）、模型调用阶段日志、报告场景提示词动态切换（`dynamic_prompt`）
+- 📄 **个人衣物护理报告**：识别报告意图后按固定工具链取外部 CSV 记录，生成 Markdown 报告，并针对异常维度（起球/褪色/缩水等）检索养护知识给出建议
+- 💭 **思考过程可视化**：图状态流翻译为 `thinking / tool / final` 三类事件，前端折叠展示推理与查询结果，最终回答打字机输出
+- 🕘 **会话记忆与指代消解**：沿用 `SqliteSaver` 方案（独立库文件 `agent_checkpoints.sqlite`）；RAG 工具读取最近历史窗口（默认 12 条），理解「它 / 这个」等指代并复用用户自述信息
+
 ## 🛠 技术栈
 
 | 分类 | 技术 |
@@ -28,28 +39,40 @@
 | 语言 | Python 3.10+（实测 3.14） |
 | Web 界面 | Streamlit（上传页 + 聊天页） |
 | 流程编排 | LangGraph `StateGraph` + `SqliteSaver`（SQLite 持久化记忆） |
+| Agent 框架 | LangChain `create_agent` + 中间件（`before_model` / `wrap_tool_call` / `dynamic_prompt`） |
 | 框架 | LangChain（LCEL、`init_chat_model`、`OpenAIEmbeddings`） |
 | 向量数据库 | Chroma（本地持久化 `./chroma_db`） |
 | 嵌入模型 | SiliconFlow `BAAI/bge-m3` |
 | 重排序模型 | SiliconFlow `BAAI/bge-reranker-v2-m3`（交叉编码器） |
 | 对话模型 | 通义千问（DashScope OpenAI 兼容模式，流式输出） |
 | 文本分割 | `RecursiveCharacterTextSplitter` |
+| 文档解析 | `pypdf`（PDF 文本提取） |
 | 去重机制 | `hashlib` MD5 + 本地记录文件 |
 
 ## 📂 项目结构
 
 ```
 rag-customer-service/
-├── app_file_uploader.py   # Streamlit 知识库上传页（知识入库入口）
-├── app_qa.py              # Streamlit 智能客服聊天页（问答入口，含会话管理）
-├── RAG.py                 # 核心：LangGraph 检索流程 + 流式生成 + SqliteSaver 记忆
-├── knowledge_base.py      # 知识库服务：MD5 去重 + 文本分割 + 向量化入库
-├── vector_stores.py       # 向量检索服务：封装 Chroma 检索器
-├── config_data.py         # 全局配置（模型、分割、检索参数；密钥走环境变量）
-├── data/                  # 示例客服知识文档（TXT）
-│   ├── 尺码推荐.txt
-│   ├── 洗涤养护.txt
-│   └── 颜色选择.txt
+├── app/                   # Streamlit 前端页面
+│   ├── app_file_uploader.py   # 知识库上传页（TXT/PDF 批量入库 + 文档管理）
+│   ├── app_qa.py              # 智能客服聊天页（经典模式，含会话管理）
+│   └── app_agent.py           # Agent 聊天页（ReAct 模式，思考过程可视化）
+├── agent/                 # Agent 模式（ReAct 工具调用）
+│   ├── react_agent.py         # Agent 核心：create_agent + 中间件 + SQLite 记忆 + 事件流
+│   ├── agent_tools.py         # 工具层：8 个工具（RAG总结/尺码查表/天气定位/报告工具链）
+│   └── agent_middleware.py    # 三类中间件：工具监控 / 模型监控 / 报告提示词切换
+├── rag/                   # 经典 RAG 模式
+│   ├── RAG.py                 # 经典模式核心：LangGraph 检索流程 + 流式生成 + SqliteSaver 记忆
+│   ├── knowledge_base.py      # 知识库服务：MD5 去重 + 文本分割 + 向量化入库 + PDF 提取
+│   └── vector_stores.py       # 向量检索服务：两阶段检索器（向量召回 + 重排序）
+├── utils/                 # 通用工具
+│   ├── logger_handler.py      # 日志：控制台 INFO + 按天文件 DEBUG（logs/）
+│   └── prompt_loader.py       # 提示词加载器
+├── config_data.py         # 全局配置（模型、分割、检索、Agent 参数；密钥走环境变量/.env）
+├── prompts/               # 提示词模板（主系统 / RAG 总结 / 报告生成）
+├── data/                  # 示例客服知识文档 + 外部护理记录
+│   ├── 尺码推荐.txt / 洗涤养护.txt / 颜色选择.txt
+│   └── external/care_records.csv   # 模拟外部系统的衣物护理记录（报告数据源）
 ├── eval/                  # 检索质量评测
 │   ├── qa_dataset.json    # 自建 24 题评测集（含标准来源与答案要点）
 │   ├── run_eval.py        # 消融评测脚本（chunk_size × top_k × rerank）
@@ -64,8 +87,11 @@ rag-customer-service/
 | ---- | ---- |
 | `chroma_db/` | Chroma 向量库持久化目录（上传文档后生成） |
 | `md5.text` | 已入库内容的 MD5 去重记录 |
-| `checkpoints.sqlite`（及 `-shm` / `-wal`） | LangGraph 对话状态持久化数据库 |
-| `sessions.json` | 聊天页会话列表 |
+| `checkpoints.sqlite`（及 `-shm` / `-wal`） | 经典模式对话状态持久化数据库 |
+| `sessions.json` | 经典模式聊天页会话列表 |
+| `agent_checkpoints.sqlite`（及 `-shm` / `-wal`） | Agent 模式对话状态持久化数据库 |
+| `agent_sessions.json` | Agent 聊天页会话列表 |
+| `logs/` | Agent 运行日志（按天落盘 `agent_YYYYMMDD.log`） |
 
 ## 🚀 快速开始
 
@@ -123,25 +149,34 @@ SILICONFLOW_API_KEY=sk-你的硅基流动密钥
 **知识库更新页**（上传文档入库）：
 
 ```bash
-streamlit run app_file_uploader.py
+streamlit run app/app_file_uploader.py
 ```
 
-**智能客服问答页**（聊天问答 + 会话管理）：
+**智能客服问答页 · 经典模式**（固定检索链路 + 会话管理）：
 
 ```bash
-streamlit run app_qa.py
+streamlit run app/app_qa.py
 ```
 
-浏览器访问 `http://localhost:8501`。**首次使用请先在上传页把 `data/` 下的 3 份示例文档上传入库**（克隆仓库后向量库为空），再打开问答页咨询。
+**智能客服问答页 · Agent 模式**（ReAct 工具调用 + 思考过程 + 护理报告）：
+
+```bash
+streamlit run app/app_agent.py
+```
+
+浏览器访问 `http://localhost:8501`。**首次使用请先在上传页把 `data/` 下的 3 份示例文档上传入库**（克隆仓库后向量库为空），再打开问答页咨询。Agent 模式可试：「毛衣怎么洗不容易变形」「那它能用漂白剂吗」「我身高175体重70kg穿什么码」「生成我的个人衣物护理报告」。
 
 ### 5. 命令行测试（可选）
 
 ```bash
 # 测试向量检索（需先完成知识入库）
-python vector_stores.py
+python -m rag.vector_stores
 
 # 测试 RAG 问答链路
-python RAG.py
+python -m rag.RAG
+
+# 命令行调试 Agent（固定会话连问两轮，验证多轮记忆）
+python -m agent.react_agent
 ```
 
 ## ⚙️ 配置说明（`config_data.py`）
@@ -162,33 +197,61 @@ python RAG.py
 | `use_rerank` | `True` | 是否启用重排序（关闭则退化为纯向量 Top-k） |
 | `rerank_model_name` | `BAAI/bge-reranker-v2-m3` | 重排序模型（与嵌入共用 SiliconFlow Key） |
 | `rerank_candidates` | `10` | 第一阶段向量召回候选数量 |
+| `checkpoint_path` | `checkpoints.sqlite` | 经典模式会话记忆库 |
+| `agent_checkpoint_path` | `agent_checkpoints.sqlite` | Agent 模式会话记忆库（与经典模式独立） |
+| `rag_history_window` | `12` | RAG 工具读取的历史消息条数（约 6 轮） |
+| `agent_recursion_limit` | `40` | LangGraph 递归上限（约束单轮工具调用次数） |
+| `external_data_path` | `data/external/care_records.csv` | 报告数据源（模拟外部系统） |
+| `prompts_dir` / `log_dir` | `prompts` / `logs` | 提示词模板目录 / 日志目录 |
+
+所有运行时路径均锚定项目根目录（`config_data.ROOT_DIR`），与启动时所在目录无关。
 
 ## 🧩 核心模块
 
-### `knowledge_base.py` — 知识库服务（入库 / 管理）
+### `rag/knowledge_base.py` — 知识库服务（入库 / 管理）
 - `get_string_md5` / `check_md5` / `save_md5` / `remove_md5`：内容级 MD5 去重与记录清理
 - `KnowledgeBaseService.upload_by_str(data, filename)`：去重检查 → 文本分割 → 向量化写入 Chroma（携带 source / create_time / operator / md5 元数据）→ 记录 MD5
 - `list_documents()`：按来源文件名聚合已入库文档（文本块数、入库时间）
 - `delete_by_source(filename)`：删除指定文档的全部文本块，并同步移除对应 MD5 记录，支持删除后重新上传
 
-### `vector_stores.py` — 检索服务（两阶段）
+### `rag/vector_stores.py` — 检索服务（两阶段）
 - `VectorStoreService(embedding)`：连接现有 Chroma 集合
 - `get_retriever()`：默认返回 `RerankRetriever`——向量召回 `rerank_candidates` 条候选，经 SiliconFlow 交叉编码器重排序后取 `top_k`；重排序接口异常时自动回退纯向量 Top-k，`use_rerank=False` 可整体关闭
 - `siliconflow_rerank(...)`：重排序 HTTP 封装（含限流/瞬时错误指数退避重试）
 
-### `RAG.py` — RAG 问答核心
+### `rag/RAG.py` — RAG 问答核心
 - `RagService`：初始化嵌入模型、Chroma 检索服务、流式对话模型与 `SqliteSaver`
 - `_build_graph()`：LangGraph `StateGraph`，`retrieve` 节点召回文档写入状态 `context`，全程以 `thread_id` 持久化到 SQLite
 - `chat_stream(user_query, thread_id)`：检索上下文 → 组装 Prompt（系统提示 + 上下文 + 历史消息）→ 流式生成回答 → 将完整回答写回图状态
 - `get_state(thread_id)`：读取指定会话的历史消息，供界面渲染
 
-### `app_file_uploader.py` — 知识上传与管理页
-- 单 TXT 文件上传，展示文件名 / 格式 / 大小，`st.session_state` 复用服务实例
+### `app/app_file_uploader.py` — 知识上传与管理页
+- TXT / PDF 多选批量上传（PDF 经 pypdf 提取文本），展示文件名 / 格式 / 大小，`st.session_state` 复用服务实例
 - 已入库文档管理：列表展示文档与块数，删除需二次确认，删除后同步清理 MD5 记录
 
-### `app_qa.py` — 智能客服聊天页
+### `app/app_qa.py` — 智能客服聊天页（经典模式）
 - 侧边栏会话管理：新增 / 切换 / 删除会话（UUID 作为 `thread_id`，列表持久化到 `sessions.json`）
 - 主区域渲染历史消息，`st.chat_input` 输入，流式实时展示回答
+
+### `agent/react_agent.py` — Agent 模式核心
+- `ReactAgent`：`create_agent` 组装模型、8 个工具、主系统提示词、三类中间件与 `SqliteSaver`（独立库文件）
+- `execute_stream(query, session_id)`：图状态流翻译为 `thinking`（带 tool_calls 的过渡话术）/ `tool`（工具结果）/ `final`（最终回答）事件
+- `get_history` / `clear_history`：读取持久化的用户提问与最终回答（过滤工具过渡消息）、清空会话记忆
+
+### `agent/agent_tools.py` — Agent 工具层（8 个工具）
+- `rag_summarize(query, runtime)`：两阶段检索 + 总结链；历史窗口经 `ToolRuntime.state` 注入（`session_id` 不作为模型可见参数），用于指代消解与用户自述信息复用
+- `get_size_recommendation(height_cm, weight_kg)`：确定性尺码查表（与 `data/尺码推荐.txt` 口径一致），双区间匹配 / 单维度兜底 / 超范围转人工
+- `get_weather` / `get_user_location`：模拟天气与定位（演示用），支撑穿搭与晾晒建议
+- `get_user_id` / `get_current_month` / `fetch_external_data` / `fill_context_for_report`：报告工具链，外部记录来自 `data/external/care_records.csv`
+
+### `agent/agent_middleware.py` — 三类中间件
+- `monitor_tool`（`wrap_tool_call`）：记录工具名、参数、耗时、异常；`fill_context_for_report` 被调用时向运行时上下文写入报告标记
+- `log_before_model`（`before_model`）：记录调用阶段（初始 / 处理用户输入 / 消化工具结果）、上下文规模、已执行工具次数
+- `report_prompt_switch`（`dynamic_prompt`）：报告标记触发后把系统提示词切换为 `prompts/report_prompt.txt`
+
+### `app/app_agent.py` — Agent 聊天页
+- 侧边栏会话管理（`agent_sessions.json`），切换会话时从持久化历史重建界面
+- `st.status` 实时展示思考与工具查询（工具名映射为中文描述），结束后折叠；最终回答打字机输出
 
 ## 📚 示例知识
 
@@ -236,15 +299,18 @@ python eval/run_eval.py --limit 3     # 冒烟测试
 
 - 未设置 API Key 环境变量时，嵌入与对话调用会失败
 - 重排序模型按量计费（费用极低）；账户无余额或不想调用时，设 `config_data.py` 中 `use_rerank = False` 即退化为纯向量检索，接口异常时也会自动回退
-- 上传内容需为 **UTF-8 编码**的 TXT 文件
+- 上传内容需为 **UTF-8 编码**的 TXT 文件或含文本层的 PDF（扫描件无文本层会被拒绝并提示）
+- Agent 模式的天气 / 定位 / 用户ID 为**模拟数据**（演示工具调用机制），护理记录来自本地 CSV；接入真实业务系统时替换 `agent/agent_tools.py` 中对应工具实现即可
+- 报告生成依赖固定工具链顺序（主提示词强约束）：`get_user_id → get_current_month → fill_context_for_report → fetch_external_data`
 - 删除 `chroma_db/` 即清空知识库；重新入库前请同步删除 `md5.text`，否则会被去重逻辑跳过
 - 删除 `checkpoints.sqlite` 与 `sessions.json` 即清空全部对话记忆与会话列表
 - **切勿将真实 API Key 写入代码并提交到仓库**
 
 ## 🗺 后续规划
 
-- [ ] 支持 PDF / Word / Markdown 等更多文档格式
-- [ ] 批量上传
+- [x] PDF 支持与批量上传（已实现：pypdf 提取 + 多选入库）
+- [ ] 支持 Word / Markdown 等更多文档格式
+- [ ] Agent 模式评测（工具选择准确率、报告质量）
 
 ## License
 

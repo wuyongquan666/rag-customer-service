@@ -1,11 +1,19 @@
+import sys
+from pathlib import Path
+
+# 将项目根目录加入模块搜索路径（streamlit 默认只加入脚本所在目录）
+_ROOT = Path(__file__).resolve().parent.parent
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+
 import streamlit as st
-from RAG import RagService
+from rag.RAG import RagService
 import uuid
 from datetime import datetime
 import json
 import os
 
-SESSION_FILE = "sessions.json"
+SESSION_FILE = str(_ROOT / "sessions.json")
 
 def load_session_list():
     if not os.path.exists(SESSION_FILE):

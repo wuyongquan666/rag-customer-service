@@ -46,6 +46,14 @@ def get_string_md5(input_str: str, encoding='utf-8'):
     return md5_hex
 
 
+def extract_pdf_text(data: bytes) -> str:
+    """从 PDF 字节流提取文本（pypdf）。扫描件等无文本层的 PDF 返回空字符串。"""
+    import io
+    from pypdf import PdfReader
+    reader = PdfReader(io.BytesIO(data))
+    return "\n".join((page.extract_text() or "") for page in reader.pages).strip()
+
+
 class KnowledgeBaseService(object):
     def __init__(self):
 
@@ -96,6 +104,22 @@ class KnowledgeBaseService(object):
 
         save_md5(md5_hex)
         return "[成功]内容已上传至知识库"
+
+    def upload_by_bytes(self, data: bytes, filename: str):
+        """按扩展名分发入库：.pdf 提取文本，.txt 按 UTF-8 解码，复用 upload_by_str 的去重与分割。"""
+        ext = os.path.splitext(filename)[1].lower()
+        if ext == ".pdf":
+            text = extract_pdf_text(data)
+            if not text:
+                return "[失败]PDF无可提取文本（可能为扫描件），请先转换为文字版"
+        elif ext == ".txt":
+            try:
+                text = data.decode("utf-8")
+            except UnicodeDecodeError:
+                return "[失败]TXT非UTF-8编码，请转换编码后重新上传"
+        else:
+            return f"[失败]不支持的文件类型：{ext}（仅支持 txt / pdf）"
+        return self.upload_by_str(text, filename)
 
     def list_documents(self):
         """列出已入库文档：按来源文件名聚合块数与入库时间。"""
