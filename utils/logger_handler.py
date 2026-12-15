@@ -1,6 +1,14 @@
 """
 日志处理：控制台 INFO + 文件 DEBUG（按天落盘 logs/agent_YYYYMMDD.log）
 """
+import os
+import sys
+
+# 支持直接以脚本路径运行（python -m 方式不受影响）
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+
 import logging
 from datetime import datetime
 from pathlib import Path

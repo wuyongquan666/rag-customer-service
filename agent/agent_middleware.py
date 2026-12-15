@@ -1,4 +1,12 @@
 """Agent 中间件：工具调用监控、模型调用监控、报告场景提示词切换"""
+import os
+import sys
+
+# 支持直接以脚本路径运行（python -m 方式不受影响）
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+
 import time
 from typing import Callable
 
@@ -58,7 +66,7 @@ def log_before_model(state, runtime):
         logger.debug(f"[log_before_model]{type(last).__name__} | {content[:200]}")
     return None
 
-
+#每次调用模型前检查是否需要切换提示词
 @dynamic_prompt
 def report_prompt_switch(request):
     if request.runtime.context.get("report_prompt_switch", False):

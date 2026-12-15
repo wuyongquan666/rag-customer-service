@@ -1,4 +1,12 @@
 """提示词加载：统一读取 prompts/ 目录下的模板文件"""
+import os
+import sys
+
+# 支持直接以脚本路径运行（python -m 方式不受影响）
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+
 from pathlib import Path
 
 import config_data as config

@@ -102,5 +102,5 @@ class RagService:
 
 if __name__ == "__main__":
     rag = RagService()
-    for c in rag.chat_stream("你好", "user_01"):
+    for c in rag.chat_stream("我身高170体重60kg穿什么码？", "user_01"):
         print(c, end="")

@@ -113,7 +113,7 @@ class ReactAgent:
 
 if __name__ == "__main__":
     agent = ReactAgent()
-    for q in ["毛衣怎么洗不容易变形", "那它能用漂白剂吗"]:
+    for q in ["我这个地方现在应该穿什么衣服"]:
         print(f"\n===== 用户：{q} =====")
         for item in agent.execute_stream(q, "session_test"):
             print(f"[{item['type']}] {item['content']}", flush=True)
