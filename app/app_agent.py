@@ -144,6 +144,24 @@ def char_generator(text: str):
         yield char
 
 
+def is_report(text: str) -> bool:
+    """识别报告类回答：Markdown 标题开头且含报告标题（与 report_prompt 的标题约定一致）。"""
+    head = text.lstrip()[:60]
+    return head.startswith("#") and "个人衣物护理报告" in head
+
+
+def report_download(text: str, key: str) -> None:
+    """报告类回答提供 .md 文件一键下载。"""
+    if is_report(text):
+        st.download_button(
+            "⬇ 下载报告（Markdown）",
+            data=text.encode("utf-8"),
+            file_name=f"个人衣物护理报告_{datetime.now():%Y%m%d_%H%M%S}.md",
+            mime="text/markdown",
+            key=key,
+        )
+
+
 tid = st.session_state["thread_id"]
 # 切换会话时从持久化历史重建界面缓存
 if st.session_state.get("loaded_tid") != tid:
@@ -153,10 +171,12 @@ if st.session_state.get("loaded_tid") != tid:
     ]
     st.session_state["loaded_tid"] = tid
 
-for message in st.session_state["messages"]:
+for i, message in enumerate(st.session_state["messages"]):
     with st.chat_message(message["role"]):
         render_thinking(message.get("thinking", []))
         st.markdown(message["content"])
+        if message["role"] == "assistant":
+            report_download(message["content"], key=f"dl_hist_{i}")
 
 prompt = st.chat_input("试试：毛衣怎么洗？/ 我身高175体重70kg穿什么码？/ 生成我的个人衣物护理报告")
 if prompt:
@@ -179,6 +199,7 @@ if prompt:
 
         if final_text:
             st.write_stream(char_generator(final_text))
+            report_download(final_text, key="dl_live")
 
     st.session_state["messages"].append({
         "role": "assistant",
