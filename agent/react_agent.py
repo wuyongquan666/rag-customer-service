@@ -1,9 +1,4 @@
-"""
-ReAct Agent：create_agent + 中间件 + SQLite 会话记忆
-- 模型自主判断「信息是否足够 → 是否调工具 → 再判断」
-- execute_stream 把图状态流翻译成 thinking / tool / final 三类事件
-- 会话记忆沿用项目的 SqliteSaver 方案（独立库文件，与经典模式互不干扰）
-"""
+"""ReAct Agent：create_agent + 中间件 + SQLite 会话记忆"""
 import sqlite3
 import warnings
 
@@ -105,7 +100,6 @@ class ReactAgent:
         return out
 
     def clear_history(self, session_id: str):
-        """清空指定会话的持久化记忆。"""
         self.saver.delete_thread(session_id)
 
 

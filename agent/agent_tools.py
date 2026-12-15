@@ -1,10 +1,4 @@
-"""
-Agent 工具层：服装客服域 8 个工具
-- rag_summarize            知识库两阶段检索（向量召回+重排序）+ 历史增强总结
-- get_size_recommendation  确定性尺码表查表
-- get_weather / get_user_location  模拟天气/定位（穿搭与晾晒建议用）
-- get_user_id / get_current_month / fetch_external_data / fill_context_for_report  报告工具链
-"""
+"""Agent 工具集：知识检索、尺码查表、环境信息、报告数据链"""
 import csv
 import json
 import random
@@ -25,7 +19,6 @@ from utils.prompt_loader import load_rag_prompt
 from rag.vector_stores import VectorStoreService
 
 
-# ---------------- RAG 总结服务（复用项目两阶段检索） ----------------
 class RagSummarizeService:
     def __init__(self):
         embedding = OpenAIEmbeddings(
@@ -84,7 +77,7 @@ def rag_summarize(query: str, runtime: ToolRuntime) -> str:
     return _rag.summarize(query, history_text)
 
 
-# ---------------- 尺码查表（与 data/尺码推荐.txt 口径一致） ----------------
+# 尺码表与 data/尺码推荐.txt 保持一致
 _SIZE_CHART = [
     ("S", 160, 165, 45, 55),
     ("M", 165, 170, 55, 62),
@@ -115,7 +108,7 @@ def get_size_recommendation(height_cm: float, weight_kg: float) -> str:
             "建议联系人工客服获取定制尺码建议。")
 
 
-# ---------------- 模拟环境工具（演示用，非真实接口） ----------------
+# 模拟环境数据（演示用）
 @tool(description="获取指定城市的天气（模拟数据），用于穿搭与洗涤晾晒建议")
 def get_weather(city: str) -> str:
     return f"{city}今日天气：晴，气温18-26摄氏度，空气湿度55%，微风，紫外线中等，适宜户外晾晒"
@@ -126,7 +119,6 @@ def get_user_location() -> str:
     return random.choice(["杭州", "深圳", "合肥", "成都"])
 
 
-# ---------------- 报告工具链 ----------------
 _USER_IDS = [str(i) for i in range(1001, 1011)]
 _external_data: dict = {}
 

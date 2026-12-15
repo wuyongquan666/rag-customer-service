@@ -1,15 +1,7 @@
-"""
-基于Streamlit完成WEB网页上传服务
-
-pip install streamlit
-
-Streamlit: 当WEB页面发生变化，则代码重新执行一遍
-"""
-
 import sys
 from pathlib import Path
 
-# 将项目根目录加入模块搜索路径（streamlit 默认只加入脚本所在目录）
+# streamlit 默认只把脚本所在目录加入 sys.path，这里补上项目根目录
 _ROOT = Path(__file__).resolve().parent.parent
 if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))
@@ -17,14 +9,11 @@ if str(_ROOT) not in sys.path:
 import streamlit as st
 from rag.knowledge_base import KnowledgeBaseService
 
-# 添加网页标题
 st.title("知识库更新服务")
 
-# session_state是一个字典
 if "service" not in st.session_state:
     st.session_state["service"] = KnowledgeBaseService()
 
-# file_uploader 文件上传框（支持 TXT / PDF，多选批量入库）
 uploaded_files = st.file_uploader(
     "请上传 TXT / PDF 文件（可多选，批量入库）",
     type=["txt", "pdf"],
@@ -35,7 +24,7 @@ if uploaded_files:
     for uploaded_file in uploaded_files:
         file_name = uploaded_file.name
         file_type = uploaded_file.type
-        file_size = uploaded_file.size / 1024   # KB
+        file_size = uploaded_file.size / 1024
 
         st.subheader(f"文件名：{file_name}")
         st.write(f"格式：{file_type} | 大小：{file_size:.2f} KB")
@@ -46,7 +35,7 @@ if uploaded_files:
             )
             st.write(result)
 
-# ---------------- 已入库文档管理 ----------------
+# 已入库文档管理
 st.divider()
 st.subheader("已入库文档管理")
 

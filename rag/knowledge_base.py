@@ -1,6 +1,3 @@
-"""
-知识库
-"""
 import os
 import config_data as config
 import hashlib
@@ -11,43 +8,31 @@ from langchain_openai import OpenAIEmbeddings
 
 
 def check_md5(md5_str: str):
-    """检查传入的md5字符串是否已经被处理过
-        return False(md5未处理过) True（已经处理过，已有记录）
-    """
     if not os.path.exists(config.md5_path):
-        # if进入表示文件不存在，md5未处理
         open(config.md5_path, "w", encoding="utf-8").close()
         return False
     else:
         for line in open(config.md5_path, "r", encoding="utf-8").readlines():
-            line = line.strip()  # 处理字符串前后的空格和回车
+            line = line.strip()
             if line == md5_str:
-                return True  # 已处理过
+                return True
         return False
 
 
 def save_md5(md5_str: str):
-    """将传入的md5字符串，记录到文件内保存"""
     with open(config.md5_path, "a", encoding="utf-8") as f:
         f.write(md5_str + '\n')
 
 
 def get_string_md5(input_str: str, encoding='utf-8'):
-    """将传入的字符串转换为md5字符串"""
-
-    # 将字符串转换为bytes字节数组
     str_bytes = input_str.encode(encoding=encoding)
-
-    # 创建md5对象
-    md5_obj = hashlib.md5()  # 得到md5对象
-    md5_obj.update(str_bytes)  # 更新内容（传入即将要转换的字节数组）
-    md5_hex = md5_obj.hexdigest()  # 得到md5的十六进制字符串
-
-    return md5_hex
+    md5_obj = hashlib.md5()
+    md5_obj.update(str_bytes)
+    return md5_obj.hexdigest()
 
 
 def extract_pdf_text(data: bytes) -> str:
-    """从 PDF 字节流提取文本（pypdf）。扫描件等无文本层的 PDF 返回空字符串。"""
+    """从 PDF 字节流提取文本，扫描件等无文本层时返回空字符串。"""
     import io
     from pypdf import PdfReader
     reader = PdfReader(io.BytesIO(data))
@@ -56,7 +41,6 @@ def extract_pdf_text(data: bytes) -> str:
 
 class KnowledgeBaseService(object):
     def __init__(self):
-
         os.makedirs(config.persist_directory, exist_ok=True)
 
         self.embedding = OpenAIEmbeddings(
@@ -79,7 +63,6 @@ class KnowledgeBaseService(object):
         )
 
     def upload_by_str(self, data: str, filename):
-        """将传入的字符串，进行向量化，存入向量数据库中"""
         md5_hex = get_string_md5(data)
 
         if check_md5(md5_hex):
@@ -106,7 +89,7 @@ class KnowledgeBaseService(object):
         return "[成功]内容已上传至知识库"
 
     def upload_by_bytes(self, data: bytes, filename: str):
-        """按扩展名分发入库：.pdf 提取文本，.txt 按 UTF-8 解码，复用 upload_by_str 的去重与分割。"""
+        """按扩展名分发入库：pdf 提取文本，txt 按 UTF-8 解码。"""
         ext = os.path.splitext(filename)[1].lower()
         if ext == ".pdf":
             text = extract_pdf_text(data)
@@ -122,7 +105,6 @@ class KnowledgeBaseService(object):
         return self.upload_by_str(text, filename)
 
     def list_documents(self):
-        """列出已入库文档：按来源文件名聚合块数与入库时间。"""
         result = self.chroma.get(include=["metadatas"])
         docs = {}
         for meta in result.get("metadatas", []):
@@ -137,7 +119,7 @@ class KnowledgeBaseService(object):
         return sorted(docs.values(), key=lambda d: d["create_time"])
 
     def delete_by_source(self, filename):
-        """按来源文件名删除文档的全部文本块，并同步清理 MD5 去重记录。"""
+        """按来源文件名删除全部文本块，并同步清理 MD5 去重记录。"""
         result = self.chroma.get(where={"source": filename}, include=["metadatas"])
         ids = result.get("ids", [])
         if not ids:
@@ -155,7 +137,6 @@ class KnowledgeBaseService(object):
 
 
 def remove_md5(md5_str: str):
-    """从 MD5 记录文件中移除指定记录（删除文档时调用）。"""
     if not os.path.exists(config.md5_path):
         return
     with open(config.md5_path, "r", encoding="utf-8") as f:
@@ -163,9 +144,3 @@ def remove_md5(md5_str: str):
     lines = [line for line in lines if line and line != md5_str]
     with open(config.md5_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + ("\n" if lines else ""))
-
-
-if __name__ == "__main__":
-    service = KnowledgeBaseService()
-    r = service.upload_by_str("吴某", "testfile")
-    print(r)

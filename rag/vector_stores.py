@@ -16,10 +16,7 @@ import config_data as config
 def siliconflow_rerank(api_key: str, model: str, query: str,
                        documents: List[str], top_n: int,
                        max_retries: int = 3) -> List[int]:
-    """调用 SiliconFlow 交叉编码器重排序接口。
-
-    :return: 按相关度降序排列的原文档下标列表（长度 top_n）
-    """
+    """调用 SiliconFlow 重排序接口，返回按相关度降序的原文档下标。"""
     url = config.rerank_base_url.rstrip("/") + "/rerank"
     payload = json.dumps({
         "model": model,
@@ -59,10 +56,7 @@ def siliconflow_rerank(api_key: str, model: str, query: str,
 
 
 class RerankRetriever(BaseRetriever):
-    """两阶段检索器：向量召回候选 -> 交叉编码器重排序 -> 取 Top-k。
-
-    重排序接口异常时自动回退为向量检索 Top-k，保证问答链路可用性。
-    """
+    """两阶段检索：向量召回 -> 重排序 -> Top-k；重排序异常时回退向量检索。"""
 
     vector_store: Any
     api_key: str
@@ -89,9 +83,6 @@ class RerankRetriever(BaseRetriever):
 
 class VectorStoreService(object):
     def __init__(self, embedding):
-        """
-        :param embedding: 嵌入模型的传入
-        """
         self.embedding = embedding
 
         self.vector_store = Chroma(

@@ -1,9 +1,4 @@
-"""
-中间件：为 Agent 提供三类横切能力
-1. monitor_tool         —— 工具调用监控：记录工具名、参数、耗时、异常；报告标记写入运行时上下文
-2. log_before_model     —— 模型调用监控：记录调用阶段、上下文规模、已执行工具次数
-3. report_prompt_switch —— 报告场景提示词切换：报告意图触发后改用报告提示词
-"""
+"""Agent 中间件：工具调用监控、模型调用监控、报告场景提示词切换"""
 import time
 from typing import Callable
 
@@ -21,7 +16,7 @@ def monitor_tool(request: ToolCallRequest, handler: Callable[[ToolCallRequest], 
     tool_name = request.tool_call["name"]
     tool_args = request.tool_call.get("args", {})
 
-    # 取出模型决定调用工具时的思考内容（state 中最后一条带 tool_calls 的 AIMessage）
+    # 模型调用工具前的思考内容
     thinking = ""
     for msg in reversed((request.state or {}).get("messages", [])):
         if isinstance(msg, AIMessage) and msg.tool_calls:
@@ -34,7 +29,7 @@ def monitor_tool(request: ToolCallRequest, handler: Callable[[ToolCallRequest], 
     start = time.time()
     try:
         if tool_name == "fill_context_for_report":
-            # 报告前置工具被调用：设置标记，供 dynamic_prompt 中间件切换提示词
+            # 设置报告标记，供 dynamic_prompt 切换提示词
             request.runtime.context["report_prompt_switch"] = True
         result = handler(request)
     except Exception as e:
